@@ -50,7 +50,7 @@
         <p class="out">2023-2025: IT Project Management &amp; Automation</p>
         <p class="out">2026-Present: Platform Engineering &amp; DevOps</p>
         <p><span class="prompt">$</span> status</p>
-        <p class="out"><span class="accent">● online</span> Bridging business objectives and technical execution</p>
+        <p class="out"><span class="accent">● online</span> Releases, monitoring and finding out why it broke</p>
         <p class="cursor-line"><span class="prompt">$</span> <span class="cursor" id="cursor">&nbsp;</span></p>
       </div>
     </div>
@@ -66,11 +66,11 @@
       <p class="eyebrow">01 - profile</p>
       <h2>Engineering with an operational perspective.</h2>
       <p class="lede">
-        DevOps Engineer with a background in high-level operational management and project delivery. 
-        I spent over five years <strong>directing business operations and high-value client projects</strong> before moving 
-        deep into technical infrastructure. This history of ownership allows me to bridge the 
-        gap between business strategy and hands-on platform engineering - building systems that are 
-        technically robust and strategically aligned.
+        DevOps engineer working on a multi-region Java platform: weekly production releases, CI/CD,
+        monitoring and production issues. What I enjoy most is <strong>troubleshooting</strong>: something is
+        broken, nobody knows why, and I find the cause and make sure it doesn't come back.
+        Before DevOps I spent six years in project and operations management, so I'm also used to
+        coordinating releases, keeping people informed during incidents and working with stakeholders.
       </p>
   </section>
 
@@ -85,7 +85,8 @@
         <div class="tags">
           <span class="tag">AWS</span><span class="tag">EC2</span><span class="tag">S3</span>
           <span class="tag">IAM</span><span class="tag">Lambda</span><span class="tag">Route53</span>
-          <span class="tag">Terraform</span><span class="tag">Ansible</span><span class="tag">Linux</span>
+          <span class="tag">Terraform</span><span class="tag">Ansible</span><span class="tag">Vault</span><span class="tag">Linux</span>
+          <span class="tag">NGINX</span><span class="tag">RabbitMQ</span><span class="tag">PostgreSQL</span><span class="tag">Supervisord</span>
         </div>
       </div>
 
@@ -93,7 +94,7 @@
         <div class="skill-head"><i class="fa-solid fa-code-branch"></i><h3>CI/CD &amp; Containers</h3></div>
         <div class="tags">
           <span class="tag">Jenkins</span><span class="tag">GitLab CI/CD</span><span class="tag">GitHub Actions</span>
-          <span class="tag">Docker</span><span class="tag">NGINX</span><span class="tag">Supervisord</span><span class="tag">PM2</span>
+          <span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">Helm</span><span class="tag">Argo CD</span>
         </div>
       </div>
 
@@ -109,15 +110,13 @@
         <div class="skill-head"><i class="fa-solid fa-terminal"></i><h3>Programming &amp; Scripting</h3></div>
         <div class="tags">
           <span class="tag">Python</span><span class="tag">Bash</span><span class="tag">Groovy</span>
-          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
         </div>
       </div>
 
       <div class="skill-card">
         <div class="skill-head"><i class="fa-solid fa-people-group"></i><h3>Project &amp; Collaboration</h3></div>
         <div class="tags">
-          <span class="tag">Jira</span><span class="tag">Confluence</span><span class="tag">Slack</span>
-          <span class="tag">TFS</span><span class="tag">Agile</span><span class="tag">Scrum</span>
+          <span class="tag">Jira</span><span class="tag">Confluence</span><span class="tag">Agile</span><span class="tag">Scrum</span>
         </div>
       </div>
 
@@ -147,7 +146,7 @@
         <ul>
           <li>Provisioned complete AWS infrastructure with Terraform for repeatable, one-command deploys.</li>
           <li>Serverless visitor counter and contact form via API Gateway, Lambda, and DynamoDB.</li>
-          <li>GitHub Actions pipeline runs Cypress end-to-end tests before every deploy.</li>
+          <li>GitHub Actions pipeline runs Cypress end-to-end tests before infrastructure changes.</li>
         </ul>
         <div class="project-links">
           <a href="https://www.ip-petrov.com" target="_blank" rel="noopener" class="btn-line"><i class="fa-solid fa-arrow-up-right-from-square"></i> live site</a>
@@ -222,13 +221,10 @@
           </div>
           <p class="stage-org">Pronet Gaming</p>
           <ul>
-            <li>Designed and maintain <strong>30+ CI/CD pipelines</strong> on Jenkins and GitLab CI/CD, plus an equal number refactored from legacy setups.</li>
-            <li>Administer <strong>100+ Linux-based servers</strong> across production, staging, and development environments.</li>
-            <li>Orchestrate <strong>weekly production deployments</strong> for a multi-service portfolio, ensuring high availability and consistent delivery across diverse environments.</li>
-            <li>Configure and optimize NGINX as a reverse proxy and web server.</li>
-            <li>Write Bash and Python automation to eliminate repetitive operational tasks.</li>
-            <li>Run monitoring and alerting with Grafana, Prometheus, and Zabbix, and regularly troubleshoot production incidents across the fleet.</li>
-            <li>Centralize application and infrastructure logging with the ELK Stack and Filebeat.</li>
+            <li>Own <strong>weekly production releases</strong> of a Java platform across staging and production: deploy order, database changes and post-deploy checks.</li>
+            <li>Working with the team to move service secrets and configuration to <strong>HashiCorp Vault</strong> and Spring Cloud Config, provisioned with Ansible.</li>
+            <li>Tightened platform access: per-application RabbitMQ users, least-privilege rights for CI deploy users, restricted service endpoints.</li>
+            <li>Run <strong>monitoring and logging</strong> (Prometheus, Grafana, Zabbix, ELK) and handle production issues across Java services, messaging, databases and Linux.</li>
           </ul>
         </div>
       </div>
@@ -243,10 +239,10 @@
           </div>
           <p class="stage-org">Pronet Gaming</p>
           <ul>
-            <li>Managed end-to-end delivery across Data Warehouse, Data Science, and Third-Party Odds Provider domains.</li>
-            <li>Introduced Jira automation that streamlined release planning and deployment coordination.</li>
-            <li>Partnered with DevOps to drive CI/CD workflows off Jira issue states.</li>
-            <li>Coordinated engineering, QA, product, and business teams on strategic deliveries.</li>
+            <li>Alongside the PM role, migrated a betting-exchange platform from the EU to the Asia region in a few weeks, including reverse-proxy routing.</li>
+            <li>Worked with the DevOps team on CI/CD workflows driven by Jira issue states.</li>
+            <li>Introduced Jira automation that simplified release planning, deployment coordination and reporting.</li>
+            <li>Managed delivery of Data Warehouse, Data Science and odds provider projects.</li>
           </ul>
         </div>
       </div>
@@ -261,9 +257,8 @@
           </div>
           <p class="stage-org">UniCredit Bulbank</p>
           <ul>
-            <li>Managed complex banking projects within scope, budget, and schedule.</li>
-            <li>Conducted risk assessments and implemented mitigation strategies.</li>
-            <li>Improved project governance through standardized documentation and reporting.</li>
+            <li>Delivered a voice bot for the bank's customer phone line: requirements, vendor coordination, testing and go-live.</li>
+            <li>Ran monthly stakeholder meetings and reported progress to senior management.</li>
           </ul>
         </div>
       </div>
@@ -332,12 +327,10 @@
       <div>
         <h3><i class="fa-solid fa-certificate"></i> Certifications</h3>
         <ul class="cred-list">
+          <li>ITIL 4 Foundation</li>
+          <li>PRINCE2 Foundation - PeopleCert</li>
           <li>DevOps Beginners to Advanced with Projects - Udemy (Imran Teli)</li>
           <li>Python Basics / Fundamentals - SoftUni</li>
-          <li>ITIL v4 Foundation</li>
-          <li>PRINCE2 Foundations - PeopleCert</li>
-          <li>New Managers Program - PwC</li>
-          <li>Microsoft Office Specialist - Microsoft</li>
         </ul>
       </div>
 
